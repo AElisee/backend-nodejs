@@ -1,0 +1,19 @@
+{
+  "name": "backend-nodejs",
+  "version": "1.0.0",
+  "description": "freecamp code tutorial",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "author": "Ange-Elisee",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2",
+    "nodemon": "^3.1.14"
+  }
+}
